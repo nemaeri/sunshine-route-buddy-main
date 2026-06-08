@@ -1,0 +1,3 @@
+PassengerAppType node
+PassengerStartupFile app.js
+PassengerNodejs /opt/cpanel/ea-nodejs24/bin/node
